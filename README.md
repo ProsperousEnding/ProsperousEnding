@@ -8,7 +8,8 @@
 
 [About](#about) ·
 [Toolkit](#toolkit) ·
-[技术博客](https://www.cnblogs.com/ProsperousEnding) ·
+[个人博客](https://blog.initzo.com/) ·
+[博客园](https://www.cnblogs.com/ProsperousEnding) ·
 [邮件联系](mailto:prosperousending@gmail.com)
 
 </div>
@@ -55,6 +56,7 @@
 欢迎交流产品、工程实践或合作想法：
 
 [GitHub](https://github.com/ProsperousEnding) ·
+[个人博客](https://blog.initzo.com/) ·
 [博客园](https://www.cnblogs.com/ProsperousEnding) ·
 [prosperousending@gmail.com](mailto:prosperousending@gmail.com)
 
